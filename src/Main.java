@@ -23,7 +23,7 @@ public class Main {
         }
         System.out.println("\n=== Array Processing ===");
         System.out.println("Top GPA Student: " + getTopStudent(studentsArray));
-        System.out.println("Honors Students Count: " + CountHonors(studentsArray));
+        System.out.println("Honors Students Count: " + countHonors(studentsArray));
         System.out.println("Total Credits Earned: " + totalCredits(studentsArray));
         Course oopCourse = new Course("OOP", "Alikhan Orazov", 5);
         oopCourse.addStudent(s1, 0);
@@ -46,7 +46,7 @@ public class Main {
         return top;
     }
 
-    public static int CountHonors(Student arr[]) {
+    public static int countHonors(Student arr[]) {
         int count = 0;
         for (int i = 0; i < arr.length; i++) {
             if (arr[i].isHonors()) {
